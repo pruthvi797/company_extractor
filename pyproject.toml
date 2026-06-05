@@ -1,0 +1,18 @@
+[project]
+name = "company-extractor-v3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "fastapi>=0.136.3",
+    "lxml>=6.1.1",
+    "python-dotenv>=1.2.2",
+    "requests>=2.34.2",
+    "selenium>=4.44.0",
+    "sqlalchemy>=2.0.50",
+    "streamlit>=1.58.0",
+    "uvicorn>=0.48.0",
+    "webdriver-manager>=4.1.1",
+]
